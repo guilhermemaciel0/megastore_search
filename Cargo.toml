@@ -1,0 +1,12 @@
+[package]
+name = "megastore_search"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+
+[dev-dependencies]
+
+[lib]
+name = "megastore_search"
+path = "src/lib.rs"
